@@ -1,31 +1,32 @@
-<div align="center">
+ <div align="center">
 
-```
-☽ · · · · · · · · ☾
-```
+☽ · · · · · · · · · · · · ☾
 
-# giovanna vinturi
+# ✦ Giovanna Vinturi ✦
 
-.NET developer · ADS student · debugging spells since 3am
+**Desenvolvedora .NET | Estudante de Análise e Desenvolvimento de Sistemas**
 
-```
-☾ · · · · · · · · ☽
-```
+*Entre linhas de código, lógica e um pouco de magia.*
+
+☾ · · · · · · · · · · · · ☽
 
 </div>
 
 ---
 
-## about
+## ✧ Sobre mim
 
-I study Systems Analysis and Development at FATEC São Caetano do Sul.
-I work mainly within the .NET ecosystem — C#, VB.NET, SQL Server — and I'm building a solid backend foundation before moving into APIs and architecture.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC São Caetano do Sul**, com foco no desenvolvimento de software e interesse especial pelo ecossistema .NET.
 
-I believe well-written code has something of a ritual to it: every function in its place, every variable named with intention, every commit with purpose.
+Atualmente, direciono meus estudos para **C#, VB.NET, SQL Server e desenvolvimento backend**, construindo uma base sólida em programação, banco de dados e boas práticas de desenvolvimento.
+
+Acredito que desenvolver software é um exercício de intenção e precisão: cada linha tem seu propósito, cada solução começa com uma boa investigação e cada projeto representa uma nova oportunidade de aprendizado.
+
+Estou sempre explorando novas possibilidades, aprimorando minhas habilidades e transformando ideias em soluções funcionais.
 
 ---
 
-## stack
+## ✧ Arsenal tecnológico
 
 <div align="center">
 
@@ -40,18 +41,27 @@ I believe well-written code has something of a ritual to it: every function in i
 
 ---
 
-## projects
+## ✧ Projetos em desenvolvimento
 
-**[Grimore](https://github.com/gipissin/grimore)** — desktop library management system
-built as an academic team project. VB.NET, Windows Forms, SQL Server, ADO.NET.
-*a grimoire that holds books, loans, and secrets.*
+### 📖 [Grimore](https://github.com/gipissin/grimore)
 
-**[Learning](https://github.com/gipissin/learning)** — studies and experiments
-C#, .NET, JavaScript.
+Sistema desktop de gerenciamento de biblioteca, desenvolvido como projeto acadêmico em equipe.
+
+**Tecnologias:** VB.NET · Windows Forms · SQL Server · ADO.NET
+
+*Um grimório digital para organizar livros, empréstimos e conhecimento.*
+
+### 🔮 [Learning](https://github.com/gipissin/learning)
+
+Repositório dedicado aos meus estudos, exercícios práticos e experimentações no universo do desenvolvimento de software.
+
+**Tecnologias:** C# · .NET · JavaScript
+
+*Cada experimento é uma nova descoberta.*
 
 ---
 
-## contact
+## ✧ Onde me encontrar
 
 <div align="center">
 
@@ -64,8 +74,12 @@ C#, .NET, JavaScript.
 
 <div align="center">
 
-*"every grimoire begins blank."*
+☽ · · · · · · · · · · · · ☾
 
-![Profile Views](https://komarev.com/ghpvc/?username=gipissin&color=9b59b6&style=flat-square)
+*"Todo grande grimório começa com uma página em branco."*
+
+![Visualizações do perfil](https://komarev.com/ghpvc/?username=gipissin&color=9b59b6&style=flat-square)
+
+☾ · · · · · · · · · · · · ☽
 
 </div>
